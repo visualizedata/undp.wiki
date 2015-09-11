@@ -15,4 +15,10 @@ Purpose: to influence policy makers through the presentation of data, informing 
 
 
 
-
+## Data
+- Additional data sources they use: 
+	- [FAO](http://faostat3.fao.org/home/E)
+	– [ILO](http://www.ilo.org/global/statistics-and-databases/statistics-overview-and-topics/gender/lang--en/index.htm)
+	- [OECD](http://stats.oecd.org/) (esp. [SIGI](http://genderindex.org/))
+	- [UN Stats](http://unstats.un.org/unsd/default.htm)
+	- [UN Economic Comission for Africa - African Centre for Statistics](http://www.uneca.org/acs)
