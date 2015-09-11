@@ -1,5 +1,3 @@
-Welcome to the undp wiki!
-
 # AfHDR (African Human Development Report)
 Purpose: to influence policy makers through the presentation of data, informing them of why they should change to increase gender equality.
 
