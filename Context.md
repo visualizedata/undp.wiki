@@ -37,3 +37,7 @@ Background: The UN Development Agenda is transitioning from [MDGs](http://www.un
    - Europe Times
    - Academic papers & reports
    - World Bank
+
+## Prior Art
+- The 2012 [AfHDR](http://www.afhdr.org)
+- [Humanitarian Development Data Visualizations tumblr](http://hdrdata.tumblr.com/)
