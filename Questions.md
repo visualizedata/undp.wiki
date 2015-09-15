@@ -7,8 +7,9 @@
 - Will we see any draft report before Dec?
 
 
--A question regarding supplementary data sets (from Jon)
 _____________________________
+-A question regarding supplementary data sets (from Jon)
+
 I plan to create a visualization of economic gender gaps by region and country using primarily the two following sets of data:
 
 
