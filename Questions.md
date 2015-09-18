@@ -77,3 +77,13 @@ I know this is a lot, so thank you so much for your help.
 
 --Jon Thirkield
 ____________________________
+
+Question from Linnea:
+
+I would like to create a visualization in response to the question: What are the social institutions which constrain women in Africa from fully participating in the development of the economy? 
+
+I will pull data from datasets in 2.2 and the general HDI dataset; and represent it country by country.
+
+Is this question okay to pursue? Because it is not one of the originally stated questions, I just wanted to run it past James. 
+
+____________________________
