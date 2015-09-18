@@ -8,22 +8,35 @@
 
 
 _____________________________
--A question regarding supplementary data sets (from Jon)
+A Question from Jon [Edited 9/18]: 
 
 I plan to create a visualization of economic gender gaps by region and country using primarily the two following sets of data:
-
 
 1. The table listing the percent of firms with female participation in ownership, management, etc (In Set 2.2 -- "Social Gaps Business")
 2. The table listing percentage of women with a bank account (In set 2.2 -- "Social Gaps Banking"
 
-There are some other smaller sets (ones that cover only handfuls of countries) that I may use, but these two seem to have the broadest coverage in relation to gender and economic well-being/participation.
+I have a specific question regarding the table "Social Gaps, Banking" which lists percentages of women with banks accounts -- is there a related data set regarding "percentage of MEN" with a bank account? I think comparing men to women would allow for more meaningful understanding of the data.
+
+I looked on the world bank databank website and found "Saved at a financial institution female(% to 15+)" along with a male counter part. But the stats differ from the "Social Gaps, Banking" data. If you could point me toward the MALE counterpart to this data that would be greatly helpful.
 
 
-I have to two questions, a simple one about "Social Gaps, Banking". And a more involved questions regarding supplementary data.
+____________________________
 
-First: In relation to the table "Social Gaps, Banking" which lists percentages of women with banks accounts -- is there a related data set regarding "percentage of MEN" with a bank account? I think comparing men to women would allow for more meaningful understand of the data.
+Question from Linnea:
 
-Second: I would like to present these data against broader economic metrics for each country. While I do plan to use the HDR indexes as context, I believe that more specifically economic indicators would allow for a more specific understanding of the data by country and region. 
+I would like to create a visualization in response to the question: What are the social institutions which constrain women in Africa from fully participating in the development of the economy? 
+
+I will pull data from datasets in 2.2 and the general HDI dataset; and represent it country by country.
+
+Is this question okay to pursue? Because it is not one of the originally stated questions, I just wanted to run it past James. 
+
+____________________________
+
+Supplementary Question from Jon [I moved this below Linnea's Question because this is a more supplementary question -- please post other, more specific/time sensitive questions above this one]:
+
+This is a supplementary question about more general data sets. It would be helpful to get some feedback at some point on these questions...
+
+I would like to present these data against broader economic metrics for each country. While I do plan to use the HDR indexes as context, I believe that more specifically economic indicators would allow for a more specific understanding of the data by country and region. 
 
 Ideally, I would like to use statistics for participation in various labor sectors -- i.e. the proportion of workers in agricultural vs. non-agricultural jobs. But after looking at the world bank site, I have found that these metrics on Africa are particularly spotty. 
 
@@ -73,17 +86,6 @@ http://databank.worldbank.org/data/reports.aspx?Code=SI.POV.NAHC&id=af3ce82b&rep
 GNP growth (annual)
 http://databank.worldbank.org/data/reports.aspx?Code=NY.GDP.MKTP.KD.ZG&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
 
-I know this is a lot, so thank you so much for your help.
+So thank you so much for your help.)
 
---Jon Thirkield
-____________________________
-
-Question from Linnea:
-
-I would like to create a visualization in response to the question: What are the social institutions which constrain women in Africa from fully participating in the development of the economy? 
-
-I will pull data from datasets in 2.2 and the general HDI dataset; and represent it country by country.
-
-Is this question okay to pursue? Because it is not one of the originally stated questions, I just wanted to run it past James. 
-
-____________________________
+_______________________________________________
