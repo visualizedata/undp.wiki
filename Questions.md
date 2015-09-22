@@ -20,17 +20,7 @@ I have a specific question regarding the table "Social Gaps, Banking" which list
 I looked on the world bank databank website and found "Saved at a financial institution female(% to 15+)" along with a male counter part. But the stats differ from the "Social Gaps, Banking" data. If you could point me toward the MALE counterpart to this data that would be greatly helpful.
 
 
-____________________________
-
-Question from Linnea:
-
-I would like to create a visualization in response to the question: What are the social institutions which constrain women in Africa from fully participating in the development of the economy? 
-
-I will pull data from datasets in 2.2 and the general HDI dataset; and represent it country by country.
-
-Is this question okay to pursue? Because it is not one of the originally stated questions, I just wanted to run it past James. 
-
-____________________________
+_________________________________________
 
 Supplementary Question from Jon [I moved this below Linnea's Question because this is a more supplementary question -- please post other, more specific/time sensitive questions above this one]:
 
