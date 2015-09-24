@@ -8,7 +8,7 @@
 
 
 _____________________________
-A Question from Jon [Edited 9/18]: 
+A Question from Jon [Edited 9/18]:
 
 I plan to create a visualization of economic gender gaps by region and country using primarily the two following sets of data:
 
@@ -26,11 +26,11 @@ Supplementary Question from Jon [I moved this below Linnea's Question because th
 
 This is a supplementary question about more general data sets. It would be helpful to get some feedback at some point on these questions...
 
-I would like to present these data against broader economic metrics for each country. While I do plan to use the HDR indexes as context, I believe that more specifically economic indicators would allow for a more specific understanding of the data by country and region. 
+I would like to present these data against broader economic metrics for each country. While I do plan to use the HDR indexes as context, I believe that more specifically economic indicators would allow for a more specific understanding of the data by country and region.
 
-Ideally, I would like to use statistics for participation in various labor sectors -- i.e. the proportion of workers in agricultural vs. non-agricultural jobs. But after looking at the world bank site, I have found that these metrics on Africa are particularly spotty. 
+Ideally, I would like to use statistics for participation in various labor sectors -- i.e. the proportion of workers in agricultural vs. non-agricultural jobs. But after looking at the world bank site, I have found that these metrics on Africa are particularly spotty.
 
-Instead I am trying to find a handful of metrics that give a more specific snapshot of the types of economies and economic wellbeing of each country. Here is a list of possible data sets from the world bank. Would you please take a look let me know if I may go ahead with some of these possibilities? 
+Instead I am trying to find a handful of metrics that give a more specific snapshot of the types of economies and economic wellbeing of each country. Here is a list of possible data sets from the world bank. Would you please take a look let me know if I may go ahead with some of these possibilities?
 
 LABOR FORCE participation
 Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate) [very strong set]
@@ -67,7 +67,7 @@ http://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS
 GDP per capita:
 http://databank.worldbank.org/data/reports.aspx?Code=NY.GDP.PCAP.CD&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
 
-Unemployment, total (% of total labor force) 
+Unemployment, total (% of total labor force)
 http://databank.worldbank.org/data/reports.aspx?Code=SL.UEM.TOTL.ZS&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
 
 Poverty headcount ratio at national poverty line (% of population)
@@ -79,3 +79,7 @@ http://databank.worldbank.org/data/reports.aspx?Code=NY.GDP.MKTP.KD.ZG&id=af3ce8
 So thank you so much for your help.)
 
 _______________________________________________
+
+Question from Barb & Jamie
+
+Would it be possible for the data tracking the male and female gdis over time? Many of us are using this information at the core of our arguments, to address improvements and causalities of reducing or the growing gender gap. It would be really helpful to have this info to make a stronger case.
