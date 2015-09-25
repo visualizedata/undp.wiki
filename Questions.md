@@ -8,78 +8,16 @@
 
 
 _____________________________
-A Question from Jon [Edited 9/18]:
+Response and Follow-up Question from Jon [9/25]
 
-I plan to create a visualization of economic gender gaps by region and country using primarily the two following sets of data:
+Thank you so much for all of your answers, they are extremely helpful.
 
-1. The table listing the percent of firms with female participation in ownership, management, etc (In Set 2.2 -- "Social Gaps Business")
-2. The table listing percentage of women with a bank account (In set 2.2 -- "Social Gaps Banking"
+As for the banking statistics by gender I cannot give you a direct link. If you go to:
 
-I have a specific question regarding the table "Social Gaps, Banking" which lists percentages of women with banks accounts -- is there a related data set regarding "percentage of MEN" with a bank account? I think comparing men to women would allow for more meaningful understanding of the data.
+http://databank.worldbank.org/data/reports.aspx?source=gender-statistics
 
-I looked on the world bank databank website and found "Saved at a financial institution female(% to 15+)" along with a male counter part. But the stats differ from the "Social Gaps, Banking" data. If you could point me toward the MALE counterpart to this data that would be greatly helpful.
+You can choose from a few hundred different series of gender statistics. I was able to build tables from the two series I asked about: "Saved at a financial institution, female (% age 15+)" and "Saved at a financial institution, male (% age 15+)" Source cited by the world bank in the meta data for those two series is "Demirguc-Kunt et al., 2015" If you want to look at the tables, I downloaded them and posted them here.
 
+http://floatingmedia.com/gender_banking_stats/
 
-_________________________________________
-
-Supplementary Question from Jon [I moved this below Linnea's Question because this is a more supplementary question -- please post other, more specific/time sensitive questions above this one]:
-
-This is a supplementary question about more general data sets. It would be helpful to get some feedback at some point on these questions...
-
-I would like to present these data against broader economic metrics for each country. While I do plan to use the HDR indexes as context, I believe that more specifically economic indicators would allow for a more specific understanding of the data by country and region.
-
-Ideally, I would like to use statistics for participation in various labor sectors -- i.e. the proportion of workers in agricultural vs. non-agricultural jobs. But after looking at the world bank site, I have found that these metrics on Africa are particularly spotty.
-
-Instead I am trying to find a handful of metrics that give a more specific snapshot of the types of economies and economic wellbeing of each country. Here is a list of possible data sets from the world bank. Would you please take a look let me know if I may go ahead with some of these possibilities?
-
-LABOR FORCE participation
-Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate) [very strong set]
-http://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS
-
-Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)
-http://data.worldbank.org/indicator/SL.TLF.CACT.MA.ZS
-
-Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)
-http://data.worldbank.org/indicator/SL.TLF.CACT.ZS
-
-
-LABOR TYPE INDICATORS: Specifically I am looking for a distribution of types of labor in the economy. i.e.: Does this country have a primarily agricultural economy, an industrial -- etc. This, I feel would be the most enlightening context for the gender data. If you have suggestions for better indicators of labor/economic types -- it would be extremely helpful. Otherwise, do you think the following sets could work as indicators of types of labor/economic opportunities for a country? What might I be missing?
-
-Agriculture, value added (% of GDP)
-http://databank.worldbank.org/data/reports.aspx?Code=NV.AGR.TOTL.ZS&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
-
-Industry, value added (% of GDP)
-http://data.worldbank.org/indicator/NV.IND.TOTL.ZS
-
-Imports of Goods and Services
-http://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
-
-Merchandise trade (% of GDP)
-http://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS
-
-
-
-GENERAL ECONOMIC INDICATORS: I don't plan to use all of these, but I would like to use 1 or 2. Do you have an opinion on which of these indicators would provide the strongest snapshot of a country's current/recent economic wellbeing?
-
-Employment to Population Ratio
-http://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS
-
-GDP per capita:
-http://databank.worldbank.org/data/reports.aspx?Code=NY.GDP.PCAP.CD&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
-
-Unemployment, total (% of total labor force)
-http://databank.worldbank.org/data/reports.aspx?Code=SL.UEM.TOTL.ZS&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
-
-Poverty headcount ratio at national poverty line (% of population)
-http://databank.worldbank.org/data/reports.aspx?Code=SI.POV.NAHC&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
-
-GNP growth (annual)
-http://databank.worldbank.org/data/reports.aspx?Code=NY.GDP.MKTP.KD.ZG&id=af3ce82b&report_name=Popular_indicators&populartype=series&ispopular=y
-
-So thank you so much for your help.)
-
-_______________________________________________
-
-Question from Barb & Jamie
-
-Would it be possible for the data tracking the male and female gdis over time? Many of us are using this information at the core of our arguments, to address improvements and causalities of reducing or the growing gender gap. It would be really helpful to have this info to make a stronger case.
+The main question here was that I was searching to find sources with both MALE and FEMALE banking stats because my visualization depends on mapping that gaps between the two. The current data only has stats for banking by women. My ultimate goal is to allow visualization for a variety of statistics divided by gender. There seem be to large number of potentially useful gender-based statistic on the dankbank site. Would it be productive for me to seek out further data sets from this site, and submit them for your approval? Or would you prefer that my visualization remain within the scope of the data provided?
