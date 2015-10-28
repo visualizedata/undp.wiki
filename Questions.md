@@ -21,3 +21,10 @@ You can choose from a few hundred different series of gender statistics. I was a
 https://github.com/visualizedata/undp/tree/master/work/jthirkield/supplementalData
 
 The main question here was that I was searching to find sources with both MALE and FEMALE banking stats because my visualization depends on mapping that gaps between the two. The current data only has stats for banking by women. My ultimate goal is to allow visualization for a variety of statistics divided by gender. There seem be to large number of potentially useful gender-based statistic on the dankbank site. Would it be productive for me to seek out further data sets from this site, and submit them for your approval? Or would you prefer that my visualization remain within the scope of the data provided?
+
+_____________________________
+Question from Linnea [10/28]
+
+The dataset for 2.2 includes data taken from the following website: http://data.unicef.org/child-protection/overview.html. Is it possible to use other data from this website? I'm specifically interested in exploring the relationships between partner violence and child marriage, which are both discussed in more depth through this website. 
+
+Thank you!
